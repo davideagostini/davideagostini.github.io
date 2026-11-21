@@ -162,9 +162,9 @@ export const apps: AppInfo[] = [
     platform: "Android",
     price: "Free + Pro",
     category: "Productivity",
-    status: "coming-soon",
+    status: "available",
     availability:
-      "Coming soon to Google Play, for Android 8.0 or later, in English and Italian. Free to use, with an optional Pro upgrade.",
+      "Available on Android through Google Play, for Android 8.0 or later, in English and Italian. Free to use, with an optional Pro upgrade.",
     icon: "/assets/apps/typetick.png",
     accent: "#2563eb",
     screenshots: [
@@ -173,7 +173,10 @@ export const apps: AppInfo[] = [
       { src: "/assets/apps/typetick/notification.webp", alt: "TypeTick countdown in the status bar and the notification" },
       { src: "/assets/apps/typetick/pomodoro.webp", alt: "TypeTick Pomodoro focus and break cycles" },
     ],
-    links: [{ label: "Website", href: "https://typetick.app/" }],
+    links: [
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.davideagostini.typetick" },
+      { label: "Website", href: "https://typetick.app/" },
+    ],
     highlights: [
       "Start a timer by typing: named timers, \"until\" a clock time, hours and minutes, seconds",
       "Quick +5 to add minutes to a running timer",
