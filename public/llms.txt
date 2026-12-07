@@ -24,7 +24,6 @@ This site contains Davide Agostini's apps, open source projects, and technical A
 - [TypeTick](https://typetick.app): the Android timer you start by typing.
 - [Eye Break](https://davideagostini.github.io/eye-break/): native macOS menu bar app for healthy screen breaks.
 - [Android Build Analyzer](https://github.com/davideagostini/android-build-analyzer): Gradle plugin for Android build hygiene, security checks, dependency analysis, and CI reports.
-- [ViaMetric](https://viametric.app): AI Search visibility analytics and LLM retrieval research.
 - [Notyze](https://github.com/davideagostini/notyze): secure note-taking backend built with Ktor and MongoDB.
 - [Translate AI](https://github.com/davideagostini/translate-ai-extension): Chrome extension for translating and summarizing text with AI.
 - [Tintracker](https://github.com/davideagostini/tintracker): Android activity and earnings tracking app.

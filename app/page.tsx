@@ -15,12 +15,6 @@ const projects = [
     tag: "Gradle Plugin",
   },
   {
-    title: "ViaMetric",
-    desc: "AI Search Visibility Analytics. My playground for understanding how LLMs index and retrieve web content.",
-    href: "https://viametric.app?ref=davideagostini.com",
-    tag: "Research",
-  },
-  {
     title: "Translate AI",
     desc: "Chrome extension for translating and summarizing text using on-device AI models.",
     href: "https://github.com/davideagostini/translate-ai-extension",
@@ -101,7 +95,7 @@ export default function Home() {
         </div>
 
         <Section title="Open source & experiments">
-          <div className="grid gap-x-10 gap-y-10 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-10 md:grid-cols-2">
             {projects.map((project) => (
               <ProjectLink key={project.title} {...project} />
             ))}
